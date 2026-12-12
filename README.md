@@ -1,4 +1,6 @@
-# Mehndi Nest
+<img src=".github/project-cover.svg" width="100%" alt="Mehndi Nest · Browse henna designs and explore the booking flow.">
+
+[Homepage](app/page.tsx) · [Sections](sections/) · [Components](components/)
 
 A Next.js portfolio for a mehndi artist. The homepage brings together a design gallery, a simulator, testimonials and a booking section.
 
